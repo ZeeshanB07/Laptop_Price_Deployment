@@ -57,3 +57,6 @@ Click the printed URL (looks like `https://xxxx-xx-xx-xxx-xx.ngrok-free.app`) �
 - Colab sessions are temporary — if the runtime disconnects or restarts, repeat steps 2–6.
 - Each new Colab session gets a new ngrok URL — share the latest one, not an old link.
 - Keep the Colab tab open while others are using the app link; closing it or letting the runtime idle-timeout will kill the tunnel.
+
+
+pyngrok
